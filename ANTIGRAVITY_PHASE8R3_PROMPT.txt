@@ -1,0 +1,8 @@
+Read AGENTS.md and PHASE8R3_FLUX_GUIDE.md. Verify this new complete ZIP on Windows.
+Install normal backend/frontend dependencies if missing; no PowerPaint/LaMa setup.
+Run full pytest, npm.cmd run test:editor and npm.cmd run build. Start localhost.
+Verify saved bedroom, blanket selection, mask preview, and FLUX controls.
+Check model status, cache-only failure and consent gating without live calls.
+Check existing quota ledgers and markers unchanged. Do not expose credentials.
+Do not call Cloudflare, Gemini, SAM3, SerpApi or AWS live without separate approval.
+Report results, exact errors and files changed. Stop before live testing/3D/AWS.

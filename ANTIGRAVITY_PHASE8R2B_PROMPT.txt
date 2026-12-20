@@ -1,0 +1,8 @@
+Read PHASE8R2B_POWERPAINT_GUIDE.md and AGENTS.md. Keep the existing project and
+private quota history. Run backend pytest, frontend build and offline mask audit.
+Run SETUP_POWERPAINT.cmd if Python 3.11 is available; report actual setup result.
+If smoke test passes, run one local blanket removal:
+.\.venv\Scripts\python.exe scripts\validate_phase8r2b.py --infer --room bed_room
+Inspect before/mask/after for bed shape and blanket removal. Do not claim visual
+success if distorted. No LaMa fallback, paid APIs, AWS provisioning, or quota
+reset. Update PROGRESS.md and TEST_REPORT.md, then stop.

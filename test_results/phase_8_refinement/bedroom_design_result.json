@@ -1,0 +1,113 @@
+{
+  "plan": {
+    "scene_key": "380ce1898bf38fd7d34feaf22e8d6d39de342626be17e52d89cba905e5d1db74",
+    "plan_id": "3f65a27b6f12ec960dae2925a9970c8f99b14c25d2a4b0029017876e0da95674",
+    "revision": 1,
+    "budget_inr": 5000,
+    "style": "modern minimalist",
+    "language": "en",
+    "items": [
+      {
+        "action": "add",
+        "title": "Minimalist Wall Art",
+        "rationale": "Adds visual interest to the empty wall space above the bed area with a clean, modern aesthetic.",
+        "target_object_id": null,
+        "region_id": "region-73e712d94622b558",
+        "requirements": [
+          {
+            "category": "wall art",
+            "search_query": "minimalist modern wall art",
+            "style": "modern minimalist",
+            "color": "neutral",
+            "material": "canvas or wood",
+            "size_hint": "medium, exact size unverified",
+            "maximum_budget_inr": 3000,
+            "placement_surface": "wall"
+          }
+        ],
+        "item_id": "idea-6b23121021924b20",
+        "fit_status": "physical_fit_unverified",
+        "requires_mobility_confirmation": false
+      },
+      {
+        "action": "add",
+        "title": "Floor Decor Vase",
+        "rationale": "Introduces a natural element to the floor corner, complementing the existing plants and maintaining a minimalist look.",
+        "target_object_id": null,
+        "region_id": "region-192eb79f17e95892",
+        "requirements": [
+          {
+            "category": "floor decor",
+            "search_query": "minimalist ceramic floor vase",
+            "style": "modern minimalist",
+            "color": "white or beige",
+            "material": "ceramic",
+            "size_hint": "small to medium, exact size unverified",
+            "maximum_budget_inr": 2000,
+            "placement_surface": "floor"
+          }
+        ],
+        "item_id": "idea-f4bd5dce883a9868",
+        "fit_status": "physical_fit_unverified",
+        "requires_mobility_confirmation": false
+      }
+    ],
+    "locked_item_ids": [],
+    "allocated_budget_inr": 5000,
+    "marketplace": "amazon.in"
+  },
+  "message": "Here is a plan to add minimalist wall art and floor decor within your budget.",
+  "clarification_needed": false,
+  "source": "cache",
+  "provider": "groq",
+  "attempted_providers": [],
+  "fallback_used": false,
+  "model": "qwen/qwen3.8-27b",
+  "requests": 0,
+  "tokens": 0,
+  "cloudflare_neurons": 0,
+  "cloudflare_neuron_accounting": "none",
+  "cache_hit": true,
+  "sourcing_requirements": [
+    {
+      "item_id": "idea-6b23121021924b20",
+      "marketplace": "amazon.in",
+      "requirement": {
+        "category": "wall art",
+        "search_query": "minimalist modern wall art",
+        "style": "modern minimalist",
+        "color": "neutral",
+        "material": "canvas or wood",
+        "size_hint": "medium, exact size unverified",
+        "maximum_budget_inr": 3000,
+        "placement_surface": "wall"
+      },
+      "region_id": "region-73e712d94622b558",
+      "target_object_id": null,
+      "verified_product": false
+    },
+    {
+      "item_id": "idea-f4bd5dce883a9868",
+      "marketplace": "amazon.in",
+      "requirement": {
+        "category": "floor decor",
+        "search_query": "minimalist ceramic floor vase",
+        "style": "modern minimalist",
+        "color": "white or beige",
+        "material": "ceramic",
+        "size_hint": "small to medium, exact size unverified",
+        "maximum_budget_inr": 2000,
+        "placement_surface": "floor"
+      },
+      "region_id": "region-192eb79f17e95892",
+      "target_object_id": null,
+      "verified_product": false
+    }
+  ],
+  "amazon_requests": 0,
+  "notes": [
+    "Ideas and maximum budget allocations only; no Amazon product has been fetched.",
+    "Image-space candidate regions and physical fit remain unverified. Unknown object movability needs confirmation.",
+    "Prior items are preserved unless explicitly patched. Locked items cannot be patched."
+  ]
+}

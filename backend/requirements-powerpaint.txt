@@ -1,0 +1,7 @@
+# Separate Python 3.11 environment, not backend .venv.
+iopaint==1.6.0
+numpy==1.26.4
+opencv-python==4.10.0.84
+transformers==4.41.2
+accelerate==0.30.1
+timm==0.9.16

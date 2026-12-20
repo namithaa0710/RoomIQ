@@ -1,0 +1,64 @@
+{
+  "room_analysis": {
+    "success": true,
+    "objects": 37,
+    "surfaces": 8,
+    "discovery": "gemini",
+    "fallback_reason": null,
+    "gemini_requests": 1,
+    "roboflow_requests": 1
+  },
+  "removal_preview": {
+    "success": true,
+    "requests": 1,
+    "revised_from_cached_native_output": true,
+    "dimensions": [
+      1280,
+      853
+    ],
+    "outside_mask_preserved": false,
+    "outside_mean_error": 17.05
+  },
+  "product_search": {
+    "success": true,
+    "matches": 8,
+    "requests": 1
+  },
+  "replacement_preview": {
+    "success": true,
+    "requests": 1,
+    "dimensions": [
+      1280,
+      853
+    ],
+    "outside_mask_preserved": true
+  },
+  "speech_playback": {
+    "success": true,
+    "provider": "gemini",
+    "requests": 1,
+    "mime": "audio/wav"
+  },
+  "speech_transcription": {
+    "success": true,
+    "provider": "groq",
+    "requests": 1,
+    "transcript": "I would like a cozy room.",
+    "instruction_spoken": false
+  },
+  "chat_ta": {
+    "success": true,
+    "requests": 1,
+    "action": "discuss"
+  },
+  "chat_hi": {
+    "success": true,
+    "requests": 1,
+    "action": "discuss"
+  },
+  "chat_en": {
+    "success": true,
+    "requests": 1,
+    "action": "discuss"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "roomiq-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:editor": "node --test tests/editorGeometry.test.js",
+    "test:voice": "node --test tests/i18n.test.js"
+  },
+  "dependencies": {
+    "i18next": "^27.2.15",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-i18next": "^18.0.4",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
+  }
+}

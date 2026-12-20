@@ -1,0 +1,64 @@
+[
+  {
+    "room": "living_room",
+    "category": "rug",
+    "external_requests": 0,
+    "selected_ids": [
+      "obj-rug-1"
+    ],
+    "selected_pixels": 30382,
+    "edited_pixels": 34222,
+    "preserved_overlap_pixels": 0,
+    "preserved_object_ids": [],
+    "allowed_containing_ids": [],
+    "coverage": 0.1375,
+    "expand_px": 5,
+    "model_inference": false
+  },
+  {
+    "room": "bed_room",
+    "category": "curtain",
+    "external_requests": 0,
+    "selected_ids": [
+      "obj-curtain-1"
+    ],
+    "selected_pixels": 144049,
+    "edited_pixels": 153535,
+    "preserved_overlap_pixels": 0,
+    "preserved_object_ids": [],
+    "allowed_containing_ids": [],
+    "coverage": 0.1406,
+    "expand_px": 5,
+    "model_inference": false
+  },
+  {
+    "room": "study_room",
+    "category": "bookshelf",
+    "external_requests": 0,
+    "selected_ids": [
+      "obj-bookshelf-1"
+    ],
+    "selected_pixels": 91031,
+    "edited_pixels": 116365,
+    "preserved_overlap_pixels": 260,
+    "preserved_object_ids": [
+      "obj-book-3",
+      "obj-book-5",
+      "obj-book-7",
+      "obj-book-8",
+      "obj-book-9",
+      "obj-book-10",
+      "obj-book-11",
+      "obj-book-12",
+      "obj-book-14",
+      "obj-book-16",
+      "obj-book-17",
+      "obj-book-18",
+      "obj-binder-2"
+    ],
+    "allowed_containing_ids": [],
+    "coverage": 0.1661,
+    "expand_px": 5,
+    "model_inference": false
+  }
+]

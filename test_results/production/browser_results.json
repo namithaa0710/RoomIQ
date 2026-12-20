@@ -1,0 +1,15 @@
+{
+  "mobile landing and privacy": true,
+  "email OTP delivery mock, resend, incorrect code, verification": true,
+  "reference room and responsive workspace": true,
+  "preferences and text chat": true,
+  "microphone capture and transcription": true,
+  "highlight selection, removal preview, comparison, download": true,
+  "continue room, actual cached catalog, sorting, choose, replacement preview": true,
+  "private saved designs and version navigation": true,
+  "resume saved design": true,
+  "reference image upload and editor preparation": true,
+  "saved design deletion": true,
+  "sign out": true,
+  "returning-user sign-in and consent withdrawal": true
+}

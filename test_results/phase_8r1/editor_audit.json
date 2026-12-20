@@ -1,0 +1,43 @@
+[
+  {
+    "room": "living_room",
+    "source_objects": 33,
+    "object_groups": 30,
+    "duplicates_grouped": 3,
+    "statuses": {
+      "removable": 18,
+      "protected": 12
+    },
+    "protected_surfaces": 7,
+    "image_sha256": "42725269b204475b01c3d0f8bff708a7511338c7c589e74d5b3837ea59a89dab",
+    "external_requests": 0
+  },
+  {
+    "room": "bed_room",
+    "source_objects": 44,
+    "object_groups": 40,
+    "duplicates_grouped": 4,
+    "statuses": {
+      "removable": 23,
+      "confirm": 14,
+      "protected": 3
+    },
+    "protected_surfaces": 8,
+    "image_sha256": "eb933e231ca2b6458d661b1c749cff4c0dc74fc46cf62ff938f6a88d484b1841",
+    "external_requests": 0
+  },
+  {
+    "room": "study_room",
+    "source_objects": 53,
+    "object_groups": 53,
+    "duplicates_grouped": 0,
+    "statuses": {
+      "removable": 38,
+      "protected": 10,
+      "confirm": 5
+    },
+    "protected_surfaces": 9,
+    "image_sha256": "a5ef319a4f96c8b53e8ff3e2fc12b113a46b3b38d9b27fddad4590bd3cbed56e",
+    "external_requests": 0
+  }
+]

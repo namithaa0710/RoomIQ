@@ -1,0 +1,18 @@
+{
+  "picks": [],
+  "missing": [
+    {
+      "item_id": "idea-9f52238480b283dc",
+      "reason": "No eligible clean-cutout product with image"
+    },
+    {
+      "item_id": "idea-be849eddf9933e28",
+      "reason": "Candidate region too small for useful placement"
+    }
+  ],
+  "total_inr": 0.0,
+  "requests": 0,
+  "notes": [
+    "Greedy selection under preallocated item budgets; physical fit and relevance unverified."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "picks": [
+    {
+      "item_id": "idea-9f52238480b283dc",
+      "asin": "B0GSQ8SRKS",
+      "price_inr": 439.0
+    },
+    {
+      "item_id": "idea-be849eddf9933e28",
+      "asin": "B09LYY8SZC",
+      "price_inr": 745.0
+    }
+  ],
+  "missing": [],
+  "total_inr": 1184.0,
+  "requests": 0,
+  "notes": [
+    "Greedy selection under preallocated item budgets; physical fit and relevance unverified."
+  ]
+}

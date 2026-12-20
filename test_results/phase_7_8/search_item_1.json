@@ -1,0 +1,93 @@
+{
+  "products": [
+    {
+      "asin": "B0GSQ8SRKS",
+      "title": "Livin'luxe Modern Sunburst Abstract Wall Painting Set of 2 with Wooden Frames | Minimalist Geometric Line Art HD Sparkle Laminated MDF Wall Decor | Contemporary Wall Art for Living Room Bedroom",
+      "price_inr": 439.0,
+      "url": "https://www.amazon.in/dp/B0GSQ8SRKS",
+      "image_url": "https://m.media-amazon.com/images/I/51zgKtnY5wL._AC_UL320_.jpg",
+      "rating": 3.7,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0HGQ986DF",
+      "title": "YANVEER Modern Abstract Wall Art Set of 2 | Elegant Beige & Gold Minimalist Line Art Framed Paintings | Aesthetic Luxury Home Decor for Living Room, Bedroom, Hall, Office & Study Room | Premium Wall Hanging Artwork (ART-11, 13X17 INCH)",
+      "price_inr": 999.0,
+      "url": "https://www.amazon.in/dp/B0HGQ986DF",
+      "image_url": "https://m.media-amazon.com/images/I/71THvZm-IPL._AC_UL320_.jpg",
+      "rating": 3.0,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GSQF1695",
+      "title": "Livin'luxe Modern Abstract Geometric Wall Painting Set of 2 with Wooden Frames | Minimalist Line Art HD Sparkle Laminated MDF Wall Decor | Contemporary Abstract Wall Art for Living Room Bedroom",
+      "price_inr": 848.0,
+      "url": "https://www.amazon.in/dp/B0GSQF1695",
+      "image_url": "https://m.media-amazon.com/images/I/61LLU2VybdL._AC_UL320_.jpg",
+      "rating": 4.0,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0H4ZTKX21",
+      "title": "Livin'luxe Modern Sunburst Abstract Wall Photo with Frame Set of 2 with Wooden Synthetic Frames | Minimalist Geometric Line Art HD Sparkle Laminated MDF Wall Decor | Wall Art for Living Room Bedroom",
+      "price_inr": 829.0,
+      "url": "https://www.amazon.in/dp/B0H4ZTKX21",
+      "image_url": "https://m.media-amazon.com/images/I/51zgKtnY5wL._AC_UL320_.jpg",
+      "rating": 4.1,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0C86RVHMT",
+      "title": "NoWorries Abstract Line Art Wall Decor | Set of 3 Framed Paintings for Home Decoration | Minimalist Wall Art for Living Room, Bedroom, Office & Cafe | Modern Prints (Theme: Abstract, Pattern: Line Art) ( Art-6, 13x19inch)",
+      "price_inr": 999.0,
+      "url": "https://www.amazon.in/dp/B0C86RVHMT",
+      "image_url": "https://m.media-amazon.com/images/I/81dpRCf4KmL._AC_UL320_.jpg",
+      "rating": 4.3,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GJ4XZHZN",
+      "title": "PAINTINGMANTRA Boho Abstract Framed Wall Art Set of 7 (1 MDF wall Hanging), Modern Neutral Aesthetic Prints with Minimal Line Art, Framed Painting Wall Decor for Living Room, Bedroom, Home, 9x13 Inch",
+      "price_inr": 999.0,
+      "url": "https://www.amazon.in/dp/B0GJ4XZHZN",
+      "image_url": "https://m.media-amazon.com/images/I/81kE9HRAulL._AC_UL320_.jpg",
+      "rating": 4.1,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0FM3K5RSQ",
+      "title": "Nozvera Boho Geometric Engineered Wood Wall Art Set of 5 Modern Abstract Round Prints with Moon, Sun, Arches, and Nature Designs Minimalist Aesthetic Wall Decor for Living Room or Bedroom",
+      "price_inr": 454.0,
+      "url": "https://www.amazon.in/dp/B0FM3K5RSQ",
+      "image_url": "https://m.media-amazon.com/images/I/81C0a-clehL._AC_UL320_.jpg",
+      "rating": 5.0,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B07SSF85P3",
+      "title": "SAF paintings Multieffect UV Textured Panel Painting (Set of 3, 12 Inches X 27 Inches (SANFC12289) SANFC12289",
+      "price_inr": 172.0,
+      "url": "https://www.amazon.in/dp/B07SSF85P3",
+      "image_url": "https://m.media-amazon.com/images/I/61QqpNoZxxL._AC_UL320_.jpg",
+      "rating": 4.2,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    }
+  ],
+  "provider": "serpapi",
+  "marketplace": "amazon.in",
+  "requests": 1,
+  "cache_hit": false,
+  "fetched_at": "2026-12-18T17:58:05.479607+00:00",
+  "notes": [
+    "Price snapshot, shipping excluded; verify on Amazon.",
+    "Search relevance and physical fit are unverified; dimensions are not available in this search response."
+  ]
+}

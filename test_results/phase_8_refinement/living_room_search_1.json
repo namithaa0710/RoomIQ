@@ -1,0 +1,93 @@
+{
+  "products": [
+    {
+      "asin": "B0HRY9SYPV",
+      "title": "Terracotta Line Face Framed Wall Art, Set of 3, 13x19 in, Natural",
+      "price_inr": 999.0,
+      "url": "https://www.amazon.in/dp/B0HRY9SYPV",
+      "image_url": "https://m.media-amazon.com/images/I/818OdTm0uTL._AC_UL320_.jpg",
+      "rating": null,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GSQ8SRKS",
+      "title": "Livin'luxe Modern Sunburst Abstract Wall Painting Set of 2 with Wooden Frames | Minimalist Geometric Line Art HD Sparkle Laminated MDF Wall Decor | Contemporary Wall Art for Living Room Bedroom",
+      "price_inr": 439.0,
+      "url": "https://www.amazon.in/dp/B0GSQ8SRKS",
+      "image_url": "https://m.media-amazon.com/images/I/51zgKtnY5wL._AC_UL320_.jpg",
+      "rating": 3.7,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B07SSF85P3",
+      "title": "SAF paintings Multieffect UV Textured Panel Painting (Set of 3, 12 Inches X 27 Inches (SANFC12289) SANFC12289",
+      "price_inr": 172.0,
+      "url": "https://www.amazon.in/dp/B07SSF85P3",
+      "image_url": "https://m.media-amazon.com/images/I/61QqpNoZxxL._AC_UL320_.jpg",
+      "rating": 4.2,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0HSRW1F99",
+      "title": "Set of 3 A4 Framed Minimalist Abstract Geometric Wall Art Prints",
+      "price_inr": 379.0,
+      "url": "https://www.amazon.in/dp/B0HSRW1F99",
+      "image_url": "https://m.media-amazon.com/images/I/31YOVY5+aXL._AC_UL320_.jpg",
+      "rating": null,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0H7HTJVPD",
+      "title": "Wallgasm Minimalist Abstract Wall Art Set of 3 with Frames | Modern Geometric Line Art & Neutral Boho Shapes | Scandinavian Contemporary Wall Decor for Living Room, Bedroom & Office (10x19)",
+      "price_inr": 1299.0,
+      "url": "https://www.amazon.in/dp/B0H7HTJVPD",
+      "image_url": "https://m.media-amazon.com/images/I/51gLOGMftJL._AC_UL320_.jpg",
+      "rating": null,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B08PBWGHNF",
+      "title": "Abstract Minimalist Wall Art, Boho Decor, Woman Line Art Botanical Plant Drawings Posters Prints for Bedroom, Kitchen, Bathroom, Office (Set of 6)",
+      "price_inr": 349.0,
+      "url": "https://www.amazon.in/dp/B08PBWGHNF",
+      "image_url": "https://m.media-amazon.com/images/I/61K4n9ZWwJL._AC_UL320_.jpg",
+      "rating": 4.7,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0H3LJ8419",
+      "title": "Homesy Modern Sunburst Abstract Wall Art Painting | Boho Minimalist Sun Art Home Decoration Painting With Frame For Living Room Bedroom Office Wall Decor Size (10X13 inch)",
+      "price_inr": 599.0,
+      "url": "https://www.amazon.in/dp/B0H3LJ8419",
+      "image_url": "https://m.media-amazon.com/images/I/71qul9MvfyL._AC_UL320_.jpg",
+      "rating": 4.0,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0FM3K5RSQ",
+      "title": "Nozvera Boho Geometric Engineered Wood Wall Art Set of 5 Modern Abstract Round Prints with Moon, Sun, Arches, and Nature Designs Minimalist Aesthetic Wall Decor for Living Room or Bedroom",
+      "price_inr": 454.0,
+      "url": "https://www.amazon.in/dp/B0FM3K5RSQ",
+      "image_url": "https://m.media-amazon.com/images/I/81C0a-clehL._AC_UL320_.jpg",
+      "rating": 5.0,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    }
+  ],
+  "provider": "serpapi",
+  "marketplace": "amazon.in",
+  "requests": 1,
+  "cache_hit": false,
+  "fetched_at": "2026-12-18T21:13:38.133571+00:00",
+  "notes": [
+    "Price snapshot, shipping excluded; verify on Amazon.",
+    "Search relevance and physical fit are unverified; dimensions are not available in this search response."
+  ]
+}

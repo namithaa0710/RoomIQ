@@ -1,0 +1,16 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {pointInPolygon,hitObjects,imagePoint,toggleSelection,selectAllRemovable,selectionManifest} from "../src/components/editorGeometry.js";
+const ring=(x,y,X,Y)=>[{x,y},{x:X,y},{x:X,y:Y},{x,y:Y}];
+const object=(id,status,polygons_px,area_px)=>({id,status,polygons_px,area_px,confidence:.9,category:id,source_ids:[id]});
+const sofa=object("sofa","removable",[ring(0,0,100,100)],10000);
+const pillow=object("pillow","removable",[ring(20,20,40,40)],400);
+const art=object("art","confirm",[ring(110,0,130,20)],400);
+const wall=object("wall","protected",[ring(0,0,200,200)],40000);
+test("polygon boundaries and outside points",()=>{assert.equal(pointInPolygon(1,1,ring(0,0,2,2)),true);assert.equal(pointInPolygon(2,2,ring(0,0,2,2)),true);assert.equal(pointInPolygon(3,2,ring(0,0,2,2)),false)});
+test("overlap exposes every hit smallest first",()=>assert.deepEqual(hitObjects([sofa,wall,pillow],25,25).map(o=>o.id),["pillow","sofa","wall"]));
+test("multi-component selection avoids artificial bridge",()=>{const o=object("multi","removable",[ring(0,0,2,2),ring(8,0,10,2)],8);assert.equal(hitObjects([o],5,1).length,0);assert.equal(hitObjects([o],9,1).length,1)});
+test("responsive coordinate mapping",()=>{assert.deepEqual(imagePoint(60,35,{left:10,top:10,width:100,height:50},200,100),{x:100,y:50});assert.equal(imagePoint(0,0,{left:10,top:10,width:100,height:50},200,100),null)});
+test("protected and unconfirmed objects cannot be selected",()=>{assert.equal(toggleSelection(new Set(),wall,new Set()).size,0);assert.equal(toggleSelection(new Set(),art,new Set()).size,0);assert.equal(toggleSelection(new Set(),art,new Set(["art"])).has("art"),true)});
+test("select all only removable and toggle off",()=>{const selected=selectAllRemovable(new Set(),[sofa,pillow,art,wall]);assert.deepEqual([...selected],["sofa","pillow"]);assert.deepEqual([...toggleSelection(selected,sofa,new Set())],["pillow"])});
+test("manifest preserves identities and confirmation and excludes protected",()=>{const m=selectionManifest({scene_id:"id",image_sha256:"sha",width:200,height:200,objects:[sofa,wall,art]},new Set(["sofa","wall","art"]),new Set(["art"]));assert.deepEqual(m.objects.map(o=>o.id),["sofa","art"]);assert.equal(m.objects[1].user_confirmed,true);assert.equal(m.image_sha256,"sha")});

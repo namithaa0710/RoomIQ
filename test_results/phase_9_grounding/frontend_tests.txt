@@ -1,0 +1,2 @@
+Editor geometry: 7 passed
+Locale coverage: 1 passed

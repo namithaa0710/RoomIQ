@@ -1,0 +1,34 @@
+{
+  "target": "cupboard",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "requests_attempted": 1,
+  "reference_dimensions": [
+    510,
+    340
+  ],
+  "original_dimensions": [
+    1280,
+    853
+  ],
+  "requested_output_dimensions": [
+    1280,
+    853
+  ],
+  "estimated_neurons": 167.04,
+  "prompt": "Edit the complete photograph in image 0. Image 1 is its aligned binary selection map: white marks the tall wooden wardrobe/cupboard on the right to remove; black marks everything to preserve. Remove ONLY that tall wooden cupboard. Reconstruct the covered right-side wall, ceiling corner, baseboard, and tiled floor behind it by continuing the existing wall paint, ceiling line, lighting, and floor reflections naturally. Keep the bed, bedside table, floating shelf, artwork, curtains, plants, and room geometry unchanged. Output the entire original room photograph with only the cupboard removed. No mask, annotations, borders, outlines or text.",
+  "response_status": 200,
+  "success": true,
+  "model_output_dimensions": [
+    1280,
+    848
+  ],
+  "dimensions_match_original": false,
+  "outside_mask_unchanged": null,
+  "outside_mask_changed_fraction": null,
+  "outside_mask_mean_absolute_rgb_error": null,
+  "strict_preservation_pass": false,
+  "visual_removal_quality": "Requires human inspection",
+  "quality_note": "Output dimensions differ; no resizing or compositing done.",
+  "received_image_format": "JPEG",
+  "elapsed_seconds": 5.13
+}

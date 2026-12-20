@@ -1,0 +1,11 @@
+.voice-control{border:1px solid #d9e4e8;border-radius:9px;padding:.65rem .85rem;margin:.7rem 0;background:#f8fafb}
+.voice-control summary{cursor:pointer;font-weight:600;color:#244e46}
+.voice-control fieldset{border:0;margin:.5rem 0;padding:0;min-width:0}
+.voice-control label{display:block;margin:.45rem 0}
+.voice-control textarea{display:block;box-sizing:border-box;width:100%;font:inherit;padding:.55rem;border:1px solid #cbd5e1;border-radius:5px}
+.voice-control button{margin:.3rem .3rem .3rem 0}
+.voice-row{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.voice-control audio{display:block;max-width:100%;margin-top:.5rem}
+.voice-note{font-size:.85rem;color:#475569}
+.voice-language select{margin-left:.6rem;padding:.4rem;font:inherit}
+.voice-control input[type=file]{max-width:100%}

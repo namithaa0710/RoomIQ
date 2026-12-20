@@ -1,0 +1,40 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "requests_attempted": 1,
+  "reference_dimensions": [
+    510,
+    340
+  ],
+  "original_dimensions": [
+    1280,
+    853
+  ],
+  "requested_output_dimensions": [
+    1280,
+    853
+  ],
+  "estimated_neurons": 167.04,
+  "actual_neurons": "Check Cloudflare dashboard",
+  "original_sha256": "380961e196d241daca37308d474cd39830d06c55e133c7dc5c1f35303a9e1636",
+  "reference_sha256": "4451b425d14baf49dd49e981220c9a17bed8aa1c1f3638f6c9e095ca0d84de2e",
+  "mask_sha256": "cbda7568166b90206d7c81f8bf2c2af2a12f07ba4609b3f15b7526b105c888d4",
+  "prompt": "Edit the complete photograph in image 0. Image 1 is its aligned binary selection map: white marks the loose draped blanket to remove; black marks everything to preserve. Remove ONLY that selected blanket. Reconstruct the covered portions of the existing smooth beige bedsheet, original upholstered bed frame and rug by continuing the visible edges, texture and lighting from their surroundings. Do not create a new bed, new object or new room. Keep the exact original bed size, shape, position, mattress height and perspective; maintain pillows, curtains, plants, artwork, wardrobe, floor, wall and ceiling. Keep the same colors, exposure, shadows, camera position, framing and aspect ratio. Do not zoom, crop, rotate, restyle or reframe. Preserve every part outside the white mask as faithfully as possible. Output the entire original room photograph with only the selected blanket removed. No mask, annotations, borders, outlines or text in the output.",
+  "cropping": false,
+  "padding": false,
+  "output_postprocessing": "None; lossless PNG encoding only if needed",
+  "response_status": 200,
+  "success": true,
+  "model_output_dimensions": [
+    1280,
+    848
+  ],
+  "dimensions_match_original": false,
+  "outside_mask_unchanged": null,
+  "outside_mask_changed_fraction": null,
+  "outside_mask_mean_absolute_rgb_error": null,
+  "strict_preservation_pass": false,
+  "visual_removal_quality": "Requires human inspection",
+  "quality_note": "Output dimensions differ; no resizing or compositing done.",
+  "received_image_format": "JPEG",
+  "elapsed_seconds": 6.33
+}

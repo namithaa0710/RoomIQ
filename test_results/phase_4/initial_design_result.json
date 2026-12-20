@@ -1,0 +1,108 @@
+{
+  "plan": {
+    "scene_key": "d78bd4b08caf885d679101d935b5969a18f1d26c76a56c538beee7b1598572a6",
+    "plan_id": "1afb763a38a6208fcd5c3be6e74fd44fbf5bd9a05d573f158bf3939686452d9d",
+    "revision": 1,
+    "budget_inr": 5000,
+    "style": "minimalist",
+    "language": "en",
+    "items": [
+      {
+        "action": "add",
+        "title": "Minimalist Wall Art",
+        "rationale": "Adding subtle wall art to enhance the minimalist aesthetic on the available wall space.",
+        "target_object_id": null,
+        "region_id": "region-1f2fffddf4fc6be4",
+        "requirements": [
+          {
+            "category": "wall art",
+            "search_query": "minimalist abstract wall art",
+            "style": "minimalist",
+            "color": "neutral",
+            "material": "canvas",
+            "size_hint": "small",
+            "maximum_budget_inr": 2500,
+            "placement_surface": "wall"
+          }
+        ],
+        "item_id": "idea-05fceeed21502f41",
+        "fit_status": "physical_fit_unverified",
+        "requires_mobility_confirmation": false
+      },
+      {
+        "action": "add",
+        "title": "Minimalist Table Lamp",
+        "rationale": "A compact lamp to add warm accent lighting while keeping surfaces clean.",
+        "target_object_id": null,
+        "region_id": "region-26a166695137b3f2",
+        "requirements": [
+          {
+            "category": "table lamp",
+            "search_query": "minimalist bedside desk lamp",
+            "style": "minimalist",
+            "color": "black",
+            "material": "metal",
+            "size_hint": "compact",
+            "maximum_budget_inr": 2500,
+            "placement_surface": "floor"
+          }
+        ],
+        "item_id": "idea-68c349ca27c15133",
+        "fit_status": "physical_fit_unverified",
+        "requires_mobility_confirmation": false
+      }
+    ],
+    "locked_item_ids": [],
+    "allocated_budget_inr": 5000,
+    "marketplace": "amazon.in"
+  },
+  "message": "Here are a few minimalist additions to complete your living room look.",
+  "clarification_needed": false,
+  "source": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "requests": 1,
+  "tokens": 3473,
+  "cache_hit": false,
+  "sourcing_requirements": [
+    {
+      "item_id": "idea-05fceeed21502f41",
+      "marketplace": "amazon.in",
+      "requirement": {
+        "category": "wall art",
+        "search_query": "minimalist abstract wall art",
+        "style": "minimalist",
+        "color": "neutral",
+        "material": "canvas",
+        "size_hint": "small",
+        "maximum_budget_inr": 2500,
+        "placement_surface": "wall"
+      },
+      "region_id": "region-1f2fffddf4fc6be4",
+      "target_object_id": null,
+      "verified_product": false
+    },
+    {
+      "item_id": "idea-68c349ca27c15133",
+      "marketplace": "amazon.in",
+      "requirement": {
+        "category": "table lamp",
+        "search_query": "minimalist bedside desk lamp",
+        "style": "minimalist",
+        "color": "black",
+        "material": "metal",
+        "size_hint": "compact",
+        "maximum_budget_inr": 2500,
+        "placement_surface": "floor"
+      },
+      "region_id": "region-26a166695137b3f2",
+      "target_object_id": null,
+      "verified_product": false
+    }
+  ],
+  "amazon_requests": 0,
+  "notes": [
+    "Ideas and maximum budget allocations only; no Amazon product has been fetched.",
+    "Image-space candidate regions and physical fit remain unverified. Unknown object movability needs confirmation.",
+    "Prior items are preserved unless explicitly patched. Locked items cannot be patched."
+  ]
+}

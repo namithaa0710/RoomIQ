@@ -1,0 +1,20 @@
+[
+  {
+    "room": "living_room",
+    "category": "rug",
+    "external_requests": 0,
+    "selected_ids": [
+      "obj-rug-1"
+    ],
+    "selected_pixels": 30382,
+    "edited_pixels": 34222,
+    "preserved_overlap_pixels": 0,
+    "preserved_object_ids": [],
+    "allowed_containing_ids": [],
+    "coverage": 0.1375,
+    "expand_px": 5,
+    "model_inference": true,
+    "latency_ms": 10291.0,
+    "model": "lama-onnx-512-fp32"
+  }
+]

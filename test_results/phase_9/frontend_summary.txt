@@ -1,0 +1,8 @@
+✓ 70 modules transformed.
+✓ built in 2.50s
+ℹ tests 7
+ℹ pass 7
+ℹ fail 0
+ℹ tests 1
+ℹ pass 1
+ℹ fail 0

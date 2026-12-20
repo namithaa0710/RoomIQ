@@ -1,0 +1,44 @@
+[
+  {
+    "room": "bed_room",
+    "placed": [
+      {
+        "item_id": "idea-6b23121021924b20",
+        "asin": "B0GQN8N68X",
+        "bbox_px": [
+          826,
+          143,
+          892,
+          237
+        ],
+        "price_inr": 299.0,
+        "action": "add",
+        "physical_fit": "unverified",
+        "perspective_applied": true,
+        "perspective_reason": "depth_and_mask_validated"
+      }
+    ],
+    "total_inr": 299.0
+  },
+  {
+    "room": "living_room",
+    "placed": [
+      {
+        "item_id": "idea-9f52238480b283dc",
+        "asin": "B0HSRW1F99",
+        "bbox_px": [
+          76,
+          147,
+          129,
+          186
+        ],
+        "price_inr": 379.0,
+        "action": "add",
+        "physical_fit": "unverified",
+        "perspective_applied": true,
+        "perspective_reason": "depth_and_mask_validated"
+      }
+    ],
+    "total_inr": 379.0
+  }
+]

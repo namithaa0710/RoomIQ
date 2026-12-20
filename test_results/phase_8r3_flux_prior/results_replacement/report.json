@@ -1,0 +1,61 @@
+{
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "requests_attempted": 1,
+  "reference_room_dimensions": [
+    510,
+    340
+  ],
+  "reference_mask_dimensions": [
+    510,
+    340
+  ],
+  "reference_product_dimensions": [
+    510,
+    510
+  ],
+  "original_dimensions": [
+    1280,
+    853
+  ],
+  "requested_output_dimensions": [
+    1280,
+    853
+  ],
+  "estimated_neurons": 172.41,
+  "actual_neurons": "Check Cloudflare dashboard",
+  "original_sha256": "380961e196d241daca37308d474cd39830d06c55e133c7dc5c1f35303a9e1636",
+  "product_sha256": "cf626af589b2a059605f11a997e69028f2f35ac0c89a0880f15ce09002338623",
+  "mask_sha256": "cbda7568166b90206d7c81f8bf2c2af2a12f07ba4609b3f15b7526b105c888d4",
+  "prompt": "Edit the complete photograph in image 0. Image 1 is its aligned binary selection map: white marks the draped blanket to replace; black marks everything to preserve. Image 2 shows the exact replacement product. Replace ONLY the selected blanket inside the white mask with the exact product shown in image 2, draped naturally over the bed. Preserve the exact color, material, texture, pattern, and design of the product in image 2. Do not invent a different item. Maintain the original room geometry, bed size and position, pillows, furniture, walls, curtains, lighting, shadows, camera perspective, framing, and aspect ratio. Preserve everything outside the white mask as faithfully as possible. Output the complete room photograph only, with no mask, outlines, or text.",
+  "cropping": false,
+  "compositing": false,
+  "output_postprocessing": "None; lossless PNG encoding only if needed",
+  "response_status": 200,
+  "success": true,
+  "model_output_dimensions": [
+    1280,
+    848
+  ],
+  "dimensions_match_original": false,
+  "outside_mask_unchanged": null,
+  "outside_mask_changed_fraction": null,
+  "outside_mask_mean_absolute_rgb_error": null,
+  "strict_preservation_pass": false,
+  "product_resemblance_metrics": {
+    "product_mean_rgb": [
+      158.53,
+      153.38,
+      149.4
+    ],
+    "generated_in_mask_mean_rgb": [
+      98.65,
+      103.18,
+      102.41
+    ],
+    "mean_rgb_distance": 91.18
+  },
+  "visual_replacement_quality": "Requires human inspection",
+  "quality_note": "Output dimensions differ; no resizing or compositing done.",
+  "received_image_format": "JPEG",
+  "elapsed_seconds": 10.03
+}

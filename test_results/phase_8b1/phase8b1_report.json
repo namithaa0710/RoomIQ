@@ -1,0 +1,173 @@
+{
+  "model": "birefnet-general-lite",
+  "provider": "CPUExecutionProvider (rembg[cpu] + onnxruntime)",
+  "memory_rss_mb": {
+    "before_load": 160.2,
+    "after_load": 462.3,
+    "after_inferences": 6703.1
+  },
+  "model_load_ms": 3943.1,
+  "cutout_comparisons": [
+    {
+      "label": "bedroom_B0GQN8N68X",
+      "asin": "B0GQN8N68X",
+      "title": "Abstract Faces Canvas Wall Art - Modern Minimalist Geometric",
+      "floodfill_ms": 121.33,
+      "floodfill_ok": true,
+      "floodfill_error": null,
+      "birefnet_ms": 16972.94,
+      "birefnet_size": [
+        156,
+        219
+      ],
+      "birefnet_bg_fraction": 0.586,
+      "comparison_png": "test_results\\phase_8b1\\compare_bedroom_B0GQN8N68X.png"
+    },
+    {
+      "label": "living_B0HSRW1F99",
+      "asin": "B0HSRW1F99",
+      "title": "Set of 3 A4 Framed Minimalist Abstract Geometric Wall Art Pr",
+      "floodfill_ms": 150.48,
+      "floodfill_ok": true,
+      "floodfill_error": null,
+      "birefnet_ms": 14794.82,
+      "birefnet_size": [
+        320,
+        237
+      ],
+      "birefnet_bg_fraction": 0.7756,
+      "comparison_png": "test_results\\phase_8b1\\compare_living_B0HSRW1F99.png"
+    },
+    {
+      "label": "bedroom_lifestyle_B0GSQ8SRKS",
+      "asin": "B0GSQ8SRKS",
+      "title": "Livin'luxe Modern Sunburst Abstract Wall Painting Set of 2 w",
+      "floodfill_ms": 10.43,
+      "floodfill_ok": false,
+      "floodfill_error": "Lifestyle or full-bleed photo detected (<45% white border).",
+      "birefnet_ms": 10608.72,
+      "birefnet_size": [
+        228,
+        210
+      ],
+      "birefnet_bg_fraction": 0.711,
+      "comparison_png": "test_results\\phase_8b1\\compare_bedroom_lifestyle_B0GSQ8SRKS.png"
+    },
+    {
+      "label": "bedroom_vase_B09LYY8SZC",
+      "asin": "B09LYY8SZC",
+      "title": "Craftribal U Shape Ceramic Minimalist Flower Vase | Pampas G",
+      "floodfill_ms": 11.45,
+      "floodfill_ok": false,
+      "floodfill_error": "Lifestyle or full-bleed photo detected (<45% white border).",
+      "birefnet_ms": 8857.69,
+      "birefnet_size": [
+        207,
+        291
+      ],
+      "birefnet_bg_fraction": 0.7329,
+      "comparison_png": "test_results\\phase_8b1\\compare_bedroom_vase_B09LYY8SZC.png"
+    }
+  ],
+  "perspective_audit": [
+    {
+      "room": "bed_room",
+      "depth_shape": [
+        1280,
+        853
+      ],
+      "usable_wall_regions": [
+        {
+          "region_id": "region-73e712d94622b558",
+          "size_px": "233x94",
+          "plane_r2": 0.9972,
+          "depth_delta_x": 0.2561,
+          "depth_delta_y": 0.0046,
+          "depth_std": 0.074
+        },
+        {
+          "region_id": "region-12f1d6ea619ca32d",
+          "size_px": "73x210",
+          "plane_r2": 0.9905,
+          "depth_delta_x": 0.121,
+          "depth_delta_y": 0.0128,
+          "depth_std": 0.0353
+        },
+        {
+          "region_id": "region-3280764bf6f43989",
+          "size_px": "86x53",
+          "plane_r2": 0.9878,
+          "depth_delta_x": 0.0858,
+          "depth_delta_y": 0.0003,
+          "depth_std": 0.0249
+        }
+      ]
+    },
+    {
+      "room": "living_room",
+      "depth_shape": [
+        576,
+        432
+      ],
+      "usable_wall_regions": [
+        {
+          "region_id": "region-1f2fffddf4fc6be4",
+          "size_px": "195x39",
+          "plane_r2": 0.9896,
+          "depth_delta_x": -0.3633,
+          "depth_delta_y": 0.001,
+          "depth_std": 0.1054
+        }
+      ]
+    },
+    {
+      "room": "study_room",
+      "depth_shape": [
+        1024,
+        684
+      ],
+      "usable_wall_regions": [
+        {
+          "region_id": "region-fb905a84f2af2384",
+          "size_px": "142x470",
+          "plane_r2": 0.9626,
+          "depth_delta_x": 0.3108,
+          "depth_delta_y": 0.0048,
+          "depth_std": 0.0914
+        },
+        {
+          "region_id": "region-5a17d5d4ec47f5fb",
+          "size_px": "190x42",
+          "plane_r2": 0.9938,
+          "depth_delta_x": 0.1397,
+          "depth_delta_y": 0.0073,
+          "depth_std": 0.0405
+        },
+        {
+          "region_id": "region-5dbde3a1b33ca77f",
+          "size_px": "73x95",
+          "plane_r2": 0.9917,
+          "depth_delta_x": 0.1115,
+          "depth_delta_y": -0.0188,
+          "depth_std": 0.0328
+        },
+        {
+          "region_id": "region-5a7d2b0a51d8bd61",
+          "size_px": "36x49",
+          "plane_r2": 0.8807,
+          "depth_delta_x": 0.0343,
+          "depth_delta_y": -0.0094,
+          "depth_std": 0.0109
+        },
+        {
+          "region_id": "region-e15b4de4ef4ce9bf",
+          "size_px": "38x42",
+          "plane_r2": 0.9825,
+          "depth_delta_x": 0.1067,
+          "depth_delta_y": -0.0091,
+          "depth_std": 0.0312
+        }
+      ]
+    }
+  ]
+}

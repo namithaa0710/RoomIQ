@@ -1,0 +1,93 @@
+{
+  "products": [
+    {
+      "asin": "B0HTZ6GSTZ",
+      "title": "Elegant - Ribbed Ceramic Vase",
+      "price_inr": 399.0,
+      "url": "https://www.amazon.in/dp/B0HTZ6GSTZ",
+      "image_url": "https://m.media-amazon.com/images/I/61TXTeR7TlL._AC_UL320_.jpg",
+      "rating": null,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0DQQ2GXRB",
+      "title": "PUREZENTO Unique White Ceramic Donut Vase 8.5 & 5.7 Inch - Set of 2 | Decorative Donut Vase for Dried Flowers & Pampas Grass | Vases for Modern Home Decor, Living Room, Office Decor Ideas",
+      "price_inr": 565.0,
+      "url": "https://www.amazon.in/dp/B0DQQ2GXRB",
+      "image_url": "https://m.media-amazon.com/images/I/61NA2BGm89L._AC_UL320_.jpg",
+      "rating": 4.3,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B09LYY8SZC",
+      "title": "Craftribal U Shape Ceramic Minimalist Flower Vase | Pampas Grass Vase | Ceramic Vase | Home Decor Centrepiece | vase for Home Decor | Matte Finish, 10 inches (White)",
+      "price_inr": 745.0,
+      "url": "https://www.amazon.in/dp/B09LYY8SZC",
+      "image_url": "https://m.media-amazon.com/images/I/71bY8nwiJpL._AC_UL320_.jpg",
+      "rating": 4.2,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0DFPYXSPD",
+      "title": "Set of 4 Ceramic Vases for Home Decor | White & Beige Modern Minimalist Vase Set | Pebble, Ribbed, Jug & D-Shape | Living Room, Shelf, Tabletop Decoration",
+      "price_inr": 1699.0,
+      "url": "https://www.amazon.in/dp/B0DFPYXSPD",
+      "image_url": "https://m.media-amazon.com/images/I/51vdC6a5trL._AC_UL320_.jpg",
+      "rating": 4.3,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GLXL51MF",
+      "title": "Glass Flower Vase (Big), Modern Decorative Vase for Home Decor & Centerpieces, Clear Glass Plant Vase for Living Room, Office, Wedding & Gifts \u2013 1 Pack",
+      "price_inr": 473.0,
+      "url": "https://www.amazon.in/dp/B0GLXL51MF",
+      "image_url": "https://m.media-amazon.com/images/I/61BtHxjJGQL._AC_UL320_.jpg",
+      "rating": 3.9,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GP7RMV5S",
+      "title": "Ceramic Stone Vase for Home Decor Ceramic Vase for Pampas Grass, Abstract Bubble Stacked Pebble Design, Minimalist Ceramic Vases for Flowers (White Pebble)",
+      "price_inr": 209.0,
+      "url": "https://www.amazon.in/dp/B0GP7RMV5S",
+      "image_url": "https://m.media-amazon.com/images/I/51Ev8iVHCCL._AC_UL320_.jpg",
+      "rating": 4.4,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0HPG126JM",
+      "title": "Ribbed Ceramic Vase for Flowers & Pampas Grass, 6 Inch",
+      "price_inr": 199.0,
+      "url": "https://www.amazon.in/dp/B0HPG126JM",
+      "image_url": "https://m.media-amazon.com/images/I/71+0cG6OMqL._AC_UL320_.jpg",
+      "rating": null,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0CWY4TKNW",
+      "title": "SPHINX Ribbed Pipe Ceramic Vase for Flowers, Pampas Grass, or Live Plants | Decorative Home & Office Centerpiece Gift \u2013 No Flowers- (White, 6 Inch)",
+      "price_inr": 227.0,
+      "url": "https://www.amazon.in/dp/B0CWY4TKNW",
+      "image_url": "https://m.media-amazon.com/images/I/61Lt6ZEiQUL._AC_UL320_.jpg",
+      "rating": 4.3,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    }
+  ],
+  "provider": "serpapi",
+  "marketplace": "amazon.in",
+  "requests": 1,
+  "cache_hit": false,
+  "fetched_at": "2026-12-18T21:10:17.390354+00:00",
+  "notes": [
+    "Price snapshot, shipping excluded; verify on Amazon.",
+    "Search relevance and physical fit are unverified; dimensions are not available in this search response."
+  ]
+}

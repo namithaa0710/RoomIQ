@@ -1,0 +1,93 @@
+{
+  "products": [
+    {
+      "asin": "B0GSQ8SRKS",
+      "title": "Livin'luxe Modern Sunburst Abstract Wall Painting Set of 2 with Wooden Frames | Minimalist Geometric Line Art HD Sparkle Laminated MDF Wall Decor | Contemporary Wall Art for Living Room Bedroom",
+      "price_inr": 439.0,
+      "url": "https://www.amazon.in/dp/B0GSQ8SRKS",
+      "image_url": "https://m.media-amazon.com/images/I/51zgKtnY5wL._AC_UL320_.jpg",
+      "rating": 3.7,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0H3J2MHJB",
+      "title": "TheMakerly Set of 3 Japandi Botanical Wall Art Paintings for Living Room | Minimalist Neutral Beige Wall Decor | Modern Scandinavian Wall Paintings for Bedroom, Office, Hall & Home Decoration (13x19 Inches)",
+      "price_inr": 939.06,
+      "url": "https://www.amazon.in/dp/B0H3J2MHJB",
+      "image_url": "https://m.media-amazon.com/images/I/81z4VSzFGzL._AC_UL320_.jpg",
+      "rating": 3.6,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GQN8N68X",
+      "title": "Abstract Faces Canvas Wall Art - Modern Minimalist Geometric Portrait, Neutral Earth Tone Boho Decor for Living Room, Bedroom & Office, Large Framed Contemporary Artwork, Ready to Hang",
+      "price_inr": 299.0,
+      "url": "https://www.amazon.in/dp/B0GQN8N68X",
+      "image_url": "https://m.media-amazon.com/images/I/61wxJ6dPcbL._AC_UL320_.jpg",
+      "rating": 1.0,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GT9FJF29",
+      "title": "Livin'luxe Minimalist Botanical Leaf Wall Painting with Wooden Frame | Modern Beige Leaf Artwork HD UV Laminated MDF Wall Decor | Aesthetic Nature Wall Art for Living Room Bedroom Home",
+      "price_inr": 1899.0,
+      "url": "https://www.amazon.in/dp/B0GT9FJF29",
+      "image_url": "https://m.media-amazon.com/images/I/61jPI3VnaML._AC_UL320_.jpg",
+      "rating": 3.9,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GS26QDQQ",
+      "title": "TheMakerly Set of 2 Minimalist Black & White Framed Wall Painting for Living Room | Modern Botanical & Bird Illustration Wall Art | Aesthetic Striped Wall Decor Frames for Bedroom, Office & Hall (M.2, 13x19 inches)",
+      "price_inr": 789.21,
+      "url": "https://www.amazon.in/dp/B0GS26QDQQ",
+      "image_url": "https://m.media-amazon.com/images/I/71awSD9uf6L._AC_UL320_.jpg",
+      "rating": 4.2,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0GVF4XJTK",
+      "title": "Modern Botanical Wall Art Set, Minimalist Leaf Prints with Geometric Designs, Natural Wood Frames, Set of 3, 10x13 Inches, Boho Home Decor",
+      "price_inr": 499.0,
+      "url": "https://www.amazon.in/dp/B0GVF4XJTK",
+      "image_url": "https://m.media-amazon.com/images/I/41BffRi+pfL._AC_UL320_.jpg",
+      "rating": 5.0,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0FLWJL4YD",
+      "title": "Geometric Deer Head Wall Art \u2013 Minimalist Modern Design",
+      "price_inr": 190.0,
+      "url": "https://www.amazon.in/dp/B0FLWJL4YD",
+      "image_url": "https://m.media-amazon.com/images/I/61fMw3U8G9L._AC_UL320_.jpg",
+      "rating": null,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    },
+    {
+      "asin": "B0HJZVSS4D",
+      "title": "Bauhaus 1919 Premium Framed Wall Poster (12x18 Inch) | Abstract Geometric Pink Wall Art | Modern Minimalist Mid Century Decor for Bedroom, Living Room, Office & Workspace | Ready-to-Hang Display Frame",
+      "price_inr": 499.0,
+      "url": "https://www.amazon.in/dp/B0HJZVSS4D",
+      "image_url": "https://m.media-amazon.com/images/I/71FPwA9UbVL._AC_UL320_.jpg",
+      "rating": 4.1,
+      "dimensions_text": null,
+      "physical_fit": "unverified"
+    }
+  ],
+  "provider": "serpapi",
+  "marketplace": "amazon.in",
+  "requests": 1,
+  "cache_hit": false,
+  "fetched_at": "2026-12-18T21:10:06.420889+00:00",
+  "notes": [
+    "Price snapshot, shipping excluded; verify on Amazon.",
+    "Search relevance and physical fit are unverified; dimensions are not available in this search response."
+  ]
+}

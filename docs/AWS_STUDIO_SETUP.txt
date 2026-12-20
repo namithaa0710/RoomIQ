@@ -1,0 +1,113 @@
+AWS STUDIO SETUP (optional after local testing)
+
+The included code supports Cognito user pools, private S3 history snapshots and
+DynamoDB owner-scoped records using existing boto3. Local mode uses SQLite and
+must not be exposed as a public website. AWS mode has no local fallback.
+Before creating resources, check the AWS Billing and Cost Management Free Tier
+page, account plan, remaining credits and service eligibility for Cognito, SES,
+DynamoDB and S3. Confirm pricing in the target region and obtain approval for
+any billable operation. No resources have been provisioned by this update. Cognito Lite and Essentials
+have a published free MAU allowance; new SES accounts may use applicable AWS
+credits but should be treated as metered until the account's eligibility is
+confirmed. Do not enable or provision services solely on the basis of these
+public pricing descriptions.
+https://aws.amazon.com/cognito/pricing/
+https://aws.amazon.com/ses/pricing/
+https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier.html
+
+1. PREPARE RESOURCES (same region as backend)
+- Cognito: preserve the existing user pool and app client so user sub IDs
+  and saved-design ownership remain stable. Configure email sign-in and
+  password authentication (ALLOW_USER_PASSWORD_AUTH), MFA OFF, and a public
+  app client without a secret. Enable name/email attributes. For this
+  application, disable public self-registration, because the backend verifies
+  the SES-delivered code before creating and activating the Cognito user.
+  Existing password accounts use normal login. Previous passwordless accounts
+  set a password through recovery.
+- SES: verify the sender email/domain in the configured AWS region. For
+  unrestricted recipient delivery, obtain production access outside the SES
+  sandbox. Use the backend execution role to send transaction emails.
+  Configure the Cognito user pool's email delivery to use the verified SES
+  identity if it also sends account notifications.
+- S3: use a private dedicated bucket, Block Public Access enabled, bucket owner
+  enforced and default SSE-S3 encryption. Never expose saved objects publicly.
+  If versioning is enabled, set noncurrent object retention/deletion policy.
+- DynamoDB: table with partition key pk (String), sort key sk (String). Choose
+  capacity after reviewing account allowances. Studio records use STUDIO#...
+  partitions, do not alter an incompatible existing table. Enable DynamoDB TTL
+  on the expires attribute to remove expired STUDIO_AUTH# token markers and STUDIO_OTP# challenges.
+
+AWS console:
+https://ap-southeast-2.console.aws.amazon.com/cognito/v2/idp/user-pools
+https://s3.console.aws.amazon.com/s3/buckets
+https://ap-southeast-2.console.aws.amazon.com/dynamodbv2/home
+
+Read-only checks in PowerShell (use your actual profile/region):
+  aws sts get-caller-identity --profile roomiq
+  aws cognito-idp list-user-pools --max-results 20 --region ap-southeast-2 --profile roomiq
+  aws dynamodb list-tables --region ap-southeast-2 --profile roomiq
+  aws s3api list-buckets --profile roomiq
+
+2. ADD/UPDATE THESE KEYS IN EXISTING .env (do not replace .env)
+ROOMIQ_ENV=production
+ROOMIQ_CORS_ORIGINS=["https://your-roomiq-domain.example"]
+ROOMIQ_STUDIO_AUTH=cognito
+ROOMIQ_EMAIL_PROVIDER=ses
+SES_FROM_EMAIL=verify.roomiq@gmail.com
+ROOMIQ_OTP_SECRET=<private random value, at least 32 characters>
+ROOMIQ_STUDIO_AWS_VERIFIED=true
+AWS_REGION=ap-southeast-2
+AWS_COGNITO_USER_POOL_ID=<actual pool ID>
+AWS_COGNITO_APP_CLIENT_ID=<public client ID>
+AWS_S3_BUCKET=<private bucket name>
+AWS_DYNAMODB_TABLE=<pk/sk table name>
+ROOMIQ_WEATHER_ENABLED=false
+
+Only set verified=true after verifying resources/access/cost. For local test
+with named AWS CLI credentials: $env:AWS_PROFILE="roomiq"
+Use backend IAM execution role in hosted mode, never frontend access keys.
+Backend role needs s3:GetObject, s3:PutObject, s3:DeleteObject restricted to
+private bucket roomiq-studio/*; dynamodb:GetItem, Query, PutItem, DeleteItem
+restricted to designated table. Cognito GetUser validates signed-in access
+token; code checks token issuer, app client, type and sub. The role also needs
+cognito-idp:AdminGetUser, AdminCreateUser, AdminSetUserPassword, and
+AdminUserGlobalSignOut scoped to this user pool, plus ses:SendEmail scoped
+to the verified sender identity. S3 ListBucket on the
+roomiq-studio/ prefix is also required for complete deletion of design snapshots.
+
+References:
+https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-authentication-flow-methods.html
+https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_AdminCreateUser.html
+https://docs.aws.amazon.com/ses/latest/dg/request-production-access.html
+https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_SignUp.html
+https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_GetUser.html
+https://docs.aws.amazon.com/cognito/latest/developerguide/troubleshooting.html
+https://open-meteo.com/en/about
+https://open-meteo.com/en/docs/geocoding-api
+Open-Meteo free API is for non-commercial use. Disable ROOMIQ_WEATHER_ENABLED
+if your use is not covered until properly licensed. City-only lookup caches
+30 minutes; no GPS or address is needed.
+
+3. VERIFY
+Restart app. /api/v1/ready should return status=ready and /api/v1/studio/config should say auth=cognito.
+Register, verify email, sign in with password, recover password, verify old
+sessions are revoked, save a design and inspect private owner-scoped storage. Test cross-account isolation and delete. No live AWS operations executed
+during development of this patch. Actual credentials/access require testing.
+
+4. PUBLIC DEPLOYMENT
+Build the supplied Dockerfile (docker build -t roomiq .) or build the frontend with npm.cmd run build and
+serve the FastAPI app over HTTPS from the same origin. All three HTML entries
+serve the same production studio. Docker exposes port 8000 and runs one worker. Set
+ROOMIQ_ENV=production, exact CORS origins, gateway body limits, authentication
+and rate limits. Protect logs, API secrets and private cache. Use a single
+long-lived backend with persistent private storage for the hackathon: existing
+live conversation state and quota/attempt locks are process/filesystem-local.
+The history adapter does NOT implement shared active sessions or cross-instance
+quota locks. Arbitrary Lambda invocations cannot reliably resume active
+in-memory sessions; multi-instance deployment requires a transactional shared
+session/quota store, request/response size handling and background jobs.
+S3 snapshots are written to immutable keys and published through conditional
+DynamoDB pointer updates. Configure lifecycle rules for abandoned snapshot objects.
+If S3 versioning is enabled, configure noncurrent version deletion as required. Use
+/api/v1/ready as the deployment readiness check and /api/v1/health as liveness.
+Billing is not automatically verified; no resources were created.

@@ -1,0 +1,3 @@
+Vite build passed: 74 modules transformed, both classic and Voice Studio entries built.
+Node tests: editor geometry 7/7, language dictionary 1/1.
+Browser microphone and live model output were not tested; local Chromium executable unavailable.

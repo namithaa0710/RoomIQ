@@ -1,0 +1,22 @@
+.room-editor{background:#fff;border:1px solid #dce4de;border-radius:14px;padding:20px;margin:0 0 20px;color:#172c23}
+.editor-intro h2{font-size:26px;margin:0}.editor-intro p,.editor-start p,.editor-sidebar p{color:#5b6e64;font-size:.9rem;margin:8px 0 12px}
+.editor-start{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}.editor-start>div{border:1px solid #dce4de;border-radius:10px;padding:16px;min-width:0}
+.room-editor h3{margin:0 0 10px;font-size:1rem}.room-editor label:not(.inline-check){display:flex;flex-direction:column;gap:5px;font-size:.84rem;margin:10px 0}
+.room-editor input:not([type=checkbox]),.room-editor select{max-width:100%;box-sizing:border-box;padding:8px;border:1px solid #d0dbd3;border-radius:6px;background:#fff;color:#172c23}
+.room-editor button{font:inherit;font-size:.83rem;font-weight:600;border:1px solid #d0dbd3;background:#fff;color:#214638;border-radius:7px;padding:8px 12px;cursor:pointer}.room-editor button:hover:not(:disabled){background:#e8f2eb}.room-editor button:disabled{opacity:.5;cursor:not-allowed}.editor-actions{display:flex;gap:6px;flex-wrap:wrap}
+.room-editor details{margin-top:12px}.room-editor summary{cursor:pointer;color:#214638;font-size:.9rem}.room-editor .inline-check{margin:8px 0}
+.editor-workspace{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:14px}.editor-photo{min-width:0}.editor-toolbar{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;font-weight:600;margin-bottom:8px}
+.editor-stage{position:relative;background:#172c23;border-radius:10px;overflow:hidden;line-height:0}.editor-stage img{display:block;width:100%;height:auto}.editor-stage canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;touch-action:manipulation}.editor-hover{position:absolute;bottom:10px;left:10px;padding:8px;background:#14251ee8;color:white;font-size:12px;line-height:1.2;border-radius:5px;pointer-events:none}
+.editor-legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.76rem;margin:10px 0;color:#54655a}.editor-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}.legend-removable{background:#a5b82b}.legend-confirm{background:#ffa755}.legend-selected{background:#17af8c}
+.editor-sidebar{border:1px solid #dce4de;border-radius:10px;padding:12px;min-width:0}.editor-list{max-height:420px;overflow:auto;display:flex;flex-direction:column;gap:5px;margin:12px 0}.room-editor .editor-object{display:flex;justify-content:space-between;align-items:center;gap:5px;text-align:left;font-weight:500;padding:9px;min-width:0}.editor-object span{min-width:0;overflow-wrap:anywhere}.editor-object span small{display:block;font-size:.7rem;margin-top:4px;color:#64776b}.editor-object>small{font-size:.67rem;text-align:right;max-width:85px;flex-shrink:0}.room-editor .editor-object.active{border-color:#169d79;background:#e0f7ed}
+.room-editor .editor-primary{width:100%;background:#20664d;color:white;border:0;padding:11px}.room-editor .editor-primary:hover:not(:disabled){background:#164d39}.editor-picker{display:flex;flex-direction:column;gap:7px;padding:12px;border:1px solid #dce4de;border-radius:8px;margin:10px 0}.editor-picker p{font-size:.85rem;margin:0}
+@media(max-width:740px){.editor-start,.editor-workspace{grid-template-columns:1fr}.room-editor{padding:12px}.editor-list{max-height:280px}}
+.editor-removal-controls{border-top:1px solid #dce4de;margin-top:14px;padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.editor-removal-result{margin-top:18px;padding:14px;border:1px solid #dce4de;border-radius:10px}
+.editor-result-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.editor-result-grid img,.editor-result-mask{width:100%;height:auto;border-radius:8px;display:block}
+.editor-result-grid h4{margin:6px 0;color:#214638;font-size:.9rem}
+.editor-removal-result>button,.editor-removal-result>a{margin-top:10px;display:inline-block}
+@media(max-width:600px){.editor-result-grid{grid-template-columns:1fr}}
+
+.room-editor textarea{box-sizing:border-box;width:100%;padding:8px;border:1px solid #d0dbd3;border-radius:6px;font:inherit;resize:vertical}

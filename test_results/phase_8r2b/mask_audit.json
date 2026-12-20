@@ -1,0 +1,55 @@
+[
+  {
+    "room": "living_room",
+    "category": "sofa",
+    "external_requests": 0,
+    "selected_ids": [
+      "obj-sofa-1"
+    ],
+    "selected_pixels": 16853,
+    "edited_pixels": 19738,
+    "preserved_overlap_pixels": 1,
+    "preserved_object_ids": [
+      "obj-throw pillow-2"
+    ],
+    "allowed_containing_ids": [],
+    "coverage": 0.0793,
+    "expand_px": 5,
+    "prompt": "Photorealistic interior photograph. unoccupied room space, continuous wall and floor where visible, natural room perspective. Match existing lighting, color, geometry and texture; preserve surrounding objects.",
+    "model_inference": false
+  },
+  {
+    "room": "bed_room",
+    "category": "blanket",
+    "external_requests": 0,
+    "selected_ids": [
+      "obj-blanket-1"
+    ],
+    "selected_pixels": 56092,
+    "edited_pixels": 60973,
+    "preserved_overlap_pixels": 0,
+    "preserved_object_ids": [],
+    "allowed_containing_ids": [],
+    "coverage": 0.0558,
+    "expand_px": 5,
+    "prompt": "Photorealistic interior photograph. continuous underlying upholstery or bedding with the original furniture shape, natural fabric texture. Match existing lighting, color, geometry and texture; preserve surrounding objects.",
+    "model_inference": false
+  },
+  {
+    "room": "study_room",
+    "category": "office chair",
+    "external_requests": 0,
+    "selected_ids": [
+      "obj-office chair-1"
+    ],
+    "selected_pixels": 24488,
+    "edited_pixels": 31099,
+    "preserved_overlap_pixels": 0,
+    "preserved_object_ids": [],
+    "allowed_containing_ids": [],
+    "coverage": 0.0444,
+    "expand_px": 5,
+    "prompt": "Photorealistic interior photograph. unoccupied room space, continuous wall and floor where visible, natural room perspective. Match existing lighting, color, geometry and texture; preserve surrounding objects.",
+    "model_inference": false
+  }
+]

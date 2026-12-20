@@ -1,0 +1,169 @@
+[
+  {
+    "room": "living_room",
+    "dimensions": [
+      576,
+      432
+    ],
+    "image_alignment_verified": true,
+    "regions": 6,
+    "usable_regions": 1,
+    "synthetic_aspect_geometry": {
+      "square": [
+        {
+          "region_id": "region-1f2fffddf4fc6be4",
+          "coverage": 0.2,
+          "min_visible_px": 39
+        }
+      ],
+      "portrait": [],
+      "landscape": [
+        {
+          "region_id": "region-1f2fffddf4fc6be4",
+          "coverage": 0.6,
+          "min_visible_px": 39
+        }
+      ]
+    },
+    "no_selection_original_unchanged": true,
+    "real_catalog_render": "not attempted",
+    "external_requests": 0
+  },
+  {
+    "room": "bed_room",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "image_alignment_verified": true,
+    "regions": 5,
+    "usable_regions": 5,
+    "synthetic_aspect_geometry": {
+      "square": [
+        {
+          "region_id": "region-73e712d94622b558",
+          "coverage": 0.4034,
+          "min_visible_px": 94
+        },
+        {
+          "region_id": "region-12f1d6ea619ca32d",
+          "coverage": 0.3476,
+          "min_visible_px": 73
+        },
+        {
+          "region_id": "region-192eb79f17e95892",
+          "coverage": 0.503,
+          "min_visible_px": 84
+        },
+        {
+          "region_id": "region-f989461c4a7c1b91",
+          "coverage": 0.1758,
+          "min_visible_px": 45
+        },
+        {
+          "region_id": "region-3280764bf6f43989",
+          "coverage": 0.6163,
+          "min_visible_px": 53
+        }
+      ],
+      "portrait": [
+        {
+          "region_id": "region-12f1d6ea619ca32d",
+          "coverage": 0.9589,
+          "min_visible_px": 70
+        }
+      ],
+      "landscape": [
+        {
+          "region_id": "region-73e712d94622b558",
+          "coverage": 0.8298,
+          "min_visible_px": 78
+        },
+        {
+          "region_id": "region-192eb79f17e95892",
+          "coverage": 0.6667,
+          "min_visible_px": 56
+        },
+        {
+          "region_id": "region-f989461c4a7c1b91",
+          "coverage": 0.5273,
+          "min_visible_px": 45
+        }
+      ]
+    },
+    "no_selection_original_unchanged": true,
+    "real_catalog_render": "not attempted",
+    "external_requests": 0
+  },
+  {
+    "room": "study_room",
+    "dimensions": [
+      1024,
+      684
+    ],
+    "image_alignment_verified": true,
+    "regions": 6,
+    "usable_regions": 6,
+    "synthetic_aspect_geometry": {
+      "square": [
+        {
+          "region_id": "region-fb905a84f2af2384",
+          "coverage": 0.3021,
+          "min_visible_px": 142
+        },
+        {
+          "region_id": "region-5a17d5d4ec47f5fb",
+          "coverage": 0.2211,
+          "min_visible_px": 42
+        },
+        {
+          "region_id": "region-5dbde3a1b33ca77f",
+          "coverage": 0.7684,
+          "min_visible_px": 73
+        },
+        {
+          "region_id": "region-5a7d2b0a51d8bd61",
+          "coverage": 0.7347,
+          "min_visible_px": 36
+        },
+        {
+          "region_id": "region-e15b4de4ef4ce9bf",
+          "coverage": 0.9048,
+          "min_visible_px": 38
+        },
+        {
+          "region_id": "region-adde096c1c76c1b9",
+          "coverage": 1.0,
+          "min_visible_px": 38
+        }
+      ],
+      "portrait": [
+        {
+          "region_id": "region-fb905a84f2af2384",
+          "coverage": 0.4495,
+          "min_visible_px": 100
+        },
+        {
+          "region_id": "region-5dbde3a1b33ca77f",
+          "coverage": 0.4384,
+          "min_visible_px": 32
+        }
+      ],
+      "landscape": [
+        {
+          "region_id": "region-fb905a84f2af2384",
+          "coverage": 0.1,
+          "min_visible_px": 47
+        },
+        {
+          "region_id": "region-5a17d5d4ec47f5fb",
+          "coverage": 0.6632,
+          "min_visible_px": 42
+        }
+      ]
+    },
+    "no_selection_original_unchanged": true,
+    "real_catalog_render": "not attempted",
+    "external_requests": 0
+  }
+]

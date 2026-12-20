@@ -1,0 +1,1 @@
+Vite production build succeeded (classic and SimpleApp); editor 7/7; locale 1/1. Browser runtime unverified: Chromium executable missing.

@@ -1,0 +1,34 @@
+{
+  "target": "bedside_table",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "requests_attempted": 1,
+  "reference_dimensions": [
+    510,
+    340
+  ],
+  "original_dimensions": [
+    1280,
+    853
+  ],
+  "requested_output_dimensions": [
+    1280,
+    853
+  ],
+  "estimated_neurons": 167.04,
+  "prompt": "Edit the complete photograph in image 0. Image 1 is its aligned binary selection map: white marks the wooden bedside table and the items resting on top of it to remove; black marks everything to preserve. Remove ONLY that bedside table and its tabletop items. Reconstruct the covered wall, baseboard, tiled floor, rug edge, and side of the bed and wardrobe by continuing their visible edges, colors, and lighting. Keep the bed, wardrobe, wall shelf, artwork, curtains, plants, and room geometry unchanged. Output the entire original room photograph with only the bedside table removed. No mask, annotations, borders, outlines or text.",
+  "response_status": 200,
+  "success": true,
+  "model_output_dimensions": [
+    1280,
+    848
+  ],
+  "dimensions_match_original": false,
+  "outside_mask_unchanged": null,
+  "outside_mask_changed_fraction": null,
+  "outside_mask_mean_absolute_rgb_error": null,
+  "strict_preservation_pass": false,
+  "visual_removal_quality": "Requires human inspection",
+  "quality_note": "Output dimensions differ; no resizing or compositing done.",
+  "received_image_format": "JPEG",
+  "elapsed_seconds": 5.91
+}

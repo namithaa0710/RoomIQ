@@ -1,0 +1,36 @@
+{
+  "placed": [
+    {
+      "item_id": "idea-9f52238480b283dc",
+      "asin": "B0C86RVHMT",
+      "bbox_px": [
+        83,
+        147,
+        122,
+        186
+      ],
+      "price_inr": 999.0,
+      "action": "add",
+      "physical_fit": "unverified"
+    },
+    {
+      "item_id": "idea-be849eddf9933e28",
+      "asin": "B0CZ9FJMTK",
+      "bbox_px": [
+        548,
+        390,
+        571,
+        412
+      ],
+      "price_inr": 899.0,
+      "action": "add",
+      "physical_fit": "unverified"
+    }
+  ],
+  "skipped": [],
+  "total_inr": 1898.0,
+  "notes": [
+    "Approximate 2D image composition only; no metric or perspective calibration.",
+    "Replacement only when new opaque pixels cover the old visible mask; hidden background is never reconstructed."
+  ]
+}

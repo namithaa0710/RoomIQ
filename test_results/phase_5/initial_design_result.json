@@ -1,0 +1,113 @@
+{
+  "plan": {
+    "scene_key": "d78bd4b08caf885d679101d935b5969a18f1d26c76a56c538beee7b1598572a6",
+    "plan_id": "8a210df0f7b0f833c3b38cc511f92274a91bd4432fcec34fcd7d0779827f64aa",
+    "revision": 1,
+    "budget_inr": 5000,
+    "style": "minimalist",
+    "language": "en",
+    "items": [
+      {
+        "action": "add",
+        "title": "Minimalist Wall Art",
+        "rationale": "Adds visual interest to the empty wall space above the TV stand without cluttering the room. Exact size unverified.",
+        "target_object_id": null,
+        "region_id": "region-1f2fffddf4fc6be4",
+        "requirements": [
+          {
+            "category": "wall art",
+            "search_query": "minimalist abstract wall art",
+            "style": "minimalist",
+            "color": "neutral",
+            "material": "canvas",
+            "size_hint": "small",
+            "maximum_budget_inr": 2000,
+            "placement_surface": "wall"
+          }
+        ],
+        "item_id": "idea-9f52238480b283dc",
+        "fit_status": "physical_fit_unverified",
+        "requires_mobility_confirmation": false
+      },
+      {
+        "action": "add",
+        "title": "Compact Floor Decor",
+        "rationale": "Introduces a subtle decorative element to the floor area near the window, balancing the room's composition. Exact size unverified.",
+        "target_object_id": null,
+        "region_id": "region-26a166695137b3f2",
+        "requirements": [
+          {
+            "category": "floor decor",
+            "search_query": "minimalist ceramic floor vase",
+            "style": "minimalist",
+            "color": "white",
+            "material": "ceramic",
+            "size_hint": "compact",
+            "maximum_budget_inr": 2000,
+            "placement_surface": "floor"
+          }
+        ],
+        "item_id": "idea-be849eddf9933e28",
+        "fit_status": "physical_fit_unverified",
+        "requires_mobility_confirmation": false
+      }
+    ],
+    "locked_item_ids": [],
+    "allocated_budget_inr": 4000,
+    "marketplace": "amazon.in"
+  },
+  "message": "Here are two minimalist additions for your living room: a small wall art piece and a compact floor-standing decor item, both within your budget.",
+  "clarification_needed": false,
+  "source": "groq",
+  "provider": "groq",
+  "attempted_providers": [
+    "groq"
+  ],
+  "fallback_used": false,
+  "model": "qwen/qwen3.8-27b",
+  "requests": 1,
+  "tokens": 3605,
+  "cache_hit": false,
+  "sourcing_requirements": [
+    {
+      "item_id": "idea-9f52238480b283dc",
+      "marketplace": "amazon.in",
+      "requirement": {
+        "category": "wall art",
+        "search_query": "minimalist abstract wall art",
+        "style": "minimalist",
+        "color": "neutral",
+        "material": "canvas",
+        "size_hint": "small",
+        "maximum_budget_inr": 2000,
+        "placement_surface": "wall"
+      },
+      "region_id": "region-1f2fffddf4fc6be4",
+      "target_object_id": null,
+      "verified_product": false
+    },
+    {
+      "item_id": "idea-be849eddf9933e28",
+      "marketplace": "amazon.in",
+      "requirement": {
+        "category": "floor decor",
+        "search_query": "minimalist ceramic floor vase",
+        "style": "minimalist",
+        "color": "white",
+        "material": "ceramic",
+        "size_hint": "compact",
+        "maximum_budget_inr": 2000,
+        "placement_surface": "floor"
+      },
+      "region_id": "region-26a166695137b3f2",
+      "target_object_id": null,
+      "verified_product": false
+    }
+  ],
+  "amazon_requests": 0,
+  "notes": [
+    "Ideas and maximum budget allocations only; no Amazon product has been fetched.",
+    "Image-space candidate regions and physical fit remain unverified. Unknown object movability needs confirmation.",
+    "Prior items are preserved unless explicitly patched. Locked items cannot be patched."
+  ]
+}
