@@ -64,10 +64,7 @@ Instead of switching between design tools and shopping websites, users can explo
       <img src="ROOM_IQ_Images/5_Home_page.png" alt="Home page where users start a new design." width="100%" /><br/>
       <sub><b>5.</b> Home page where users start a new design.</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="ROOM_IQ_Images/6_after_uploading_image.png" alt="Room photo uploaded and ready for analysis." width="100%" /><br/>
-      <sub><b>6.</b> Room photo uploaded and ready for analysis.</sub>
-    </td>
+    
   </tr>
   <tr>
     <td align="center" width="50%">
