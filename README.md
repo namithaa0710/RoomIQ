@@ -32,6 +32,82 @@ Instead of switching between design tools and shopping websites, users can explo
 | Personal design history | Provides account access and saved design sessions. |
 | Seasonal styling | Lets users request cozy, winter-inspired makeovers tailored to their room and budget. |
 
+## Demo Video
+
+▶️ [Watch the RoomIQ demo](Video_Project_1__1_.mp4)
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/1_INTRO.png" alt="Intro screen introducing RoomIQ." width="100%" /><br/>
+      <sub><b>1.</b> Intro screen introducing RoomIQ.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/2_Login.png" alt="Secure login for returning users." width="100%" /><br/>
+      <sub><b>2.</b> Secure login for returning users.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/3_Create_account.png" alt="Account creation for new users." width="100%" /><br/>
+      <sub><b>3.</b> Account creation for new users.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/4_OTP.png" alt="Email OTP verification step." width="100%" /><br/>
+      <sub><b>4.</b> Email OTP verification step.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/5_Home_page.png" alt="Home page where users start a new design." width="100%" /><br/>
+      <sub><b>5.</b> Home page where users start a new design.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/6_after_uploading_image.png" alt="Room photo uploaded and ready for analysis." width="100%" /><br/>
+      <sub><b>6.</b> Room photo uploaded and ready for analysis.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/7_Design_preff.png" alt="Collecting style, colour and budget preferences." width="100%" /><br/>
+      <sub><b>7.</b> Collecting style, colour and budget preferences.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/8_AI_response.png" alt="AI design suggestions based on the room and preferences." width="100%" /><br/>
+      <sub><b>8.</b> AI design suggestions based on the room and preferences.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/9_Multilingual_responsse.png" alt="Multilingual chat responding in the user's language." width="100%" /><br/>
+      <sub><b>9.</b> Multilingual chat responding in the user's language.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/10_automatic_object_selection.png" alt="Automatic detection and selection of the object to replace." width="100%" /><br/>
+      <sub><b>10.</b> Automatic detection and selection of the object to replace.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/11_amazon_findings.png" alt="Matching Amazon India products found for the selection." width="100%" /><br/>
+      <sub><b>11.</b> Matching Amazon India products found for the selection.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/12_replaced_object.png" alt="Selected product placed into the room by AI editing." width="100%" /><br/>
+      <sub><b>12.</b> Selected product placed into the room by AI editing.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ROOM_IQ_Images/13_final_view.png" alt="Final before/after view of the redesigned room." width="100%" /><br/>
+      <sub><b>13.</b> Final before/after view of the redesigned room.</sub>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
 ## System Architecture
 
 ![RoomIQ system architecture](RoomIQ%20architecture%20diagram%20with%20AWS%20updates.png)
