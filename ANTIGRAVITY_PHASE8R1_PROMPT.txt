@@ -1,7 +1,0 @@
-Read PHASE8R1_EDITOR_GUIDE.md and AGENTS.md. Merge the new RoomIQ editor source
-preserving local .env, caches, all quota/attempt ledgers and newer artifacts.
-Run full pytest, npm.cmd run test:editor, npm.cmd run build, and
-scripts/validate_phase8r1_offline.py. Start app and manually verify all three
-saved rooms: hover, clicks, overlapping object picker, confirm uncertain,
-select all, clear, protected objects and export. No provider calls, image
-downloads or AWS resources. Stop before actual object removal.
