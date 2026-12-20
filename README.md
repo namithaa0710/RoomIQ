@@ -103,7 +103,7 @@ The application also includes a local development path using SQLite and Gmail SM
 
 RoomIQ uses server-side provider credentials, authenticated access, user approval before design actions, and private storage for the cloud architecture. External AI inference may process uploaded images or audio when enabled; users should avoid uploading sensitive content.
 
-> AI-generated previews are design visualizations, not guaranteed physical measurements or installation results.
+
 
 ---
 
