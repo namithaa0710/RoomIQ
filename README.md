@@ -34,7 +34,7 @@ Instead of switching between design tools and shopping websites, users can explo
 
 ## Demo Video
 
-▶️ [Watch the RoomIQ demo](Video_Project_1__1_.mp4)
+▶️ [Watch the RoomIQ demo](https://youtu.be/w_kXz94q4_c?si=W5TR_RJPNFGHwBga)
 
 ## Screenshots
 
